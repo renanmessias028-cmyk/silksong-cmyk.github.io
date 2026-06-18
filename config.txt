@@ -1,0 +1,2 @@
+git config --global user.name renanmessias028-cmyk
+git config --global user.email renanmessias028@gmail.com
