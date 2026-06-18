@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>   
+       
+        <article class="barra"></article>
+        <header>
+            
+        </header>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Aula 2.1 </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>            
+            <div class="circulo"  id="hornet">
+                <img src="img/hornet.png">
+            </div>
+                <h1>Hollow Knight: Silksong</h1>
+            <div class="circulo2" id="knight">
+                <img src="img/Knigth.png">
+          </div>
+       
+       <script>
+            let hornet = document.getElementById('hornet');
+            let audioHornet = new Audio('Audio/Hornet voz definitiva.mp3')
+            hornet.addEventListener('mousedown', () => {
+                audioHornet.play();
+            })
+        </script>
+         
+         <script>
+            let knigth = document.getElementById('knight');
+            let audioKnigth = new Audio('Audio/Hollow Knight.mp3')
+            knigth.addEventListener('mousedown', () => {
+                audioKnigth.play();
+            })
+        </script>
+    </body>
+</html>
